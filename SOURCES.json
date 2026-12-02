@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "imported_at": "2026-12-02",
+  "upstream": {
+    "repository": "https://github.com/emilkowalski/skills",
+    "ref": "main",
+    "author": "Emil Kowalski",
+    "license": "MIT",
+    "license_file": "licenses/emil-kowalski-MIT.txt",
+    "files": [
+      {
+        "source_path": "skills/emil-design-eng/SKILL.md",
+        "path": "skills/emil-design-eng/SKILL.md",
+        "git_blob_sha": "5155a4bf33e99028645dbdad4c049a3d209b1f21"
+      },
+      {
+        "source_path": "skills/animate/SKILL.md",
+        "path": "skills/animate/SKILL.md",
+        "git_blob_sha": "69338805e0ea1c77d6f4c1987d516f46b1657819"
+      },
+      {
+        "source_path": "skills/animate-expo/SKILL.md",
+        "path": "skills/animate-expo/SKILL.md",
+        "git_blob_sha": "2ab54f8a9edda2cf679fc830ab7fab874320fc00"
+      },
+      {
+        "source_path": "skills/review-animations/SKILL.md",
+        "path": "skills/review-animations/SKILL.md",
+        "git_blob_sha": "70bb73c016d0dafc28c03272a205cd97ece9f06d"
+      },
+      {
+        "source_path": "skills/improve-animations/SKILL.md",
+        "path": "skills/improve-animations/SKILL.md",
+        "git_blob_sha": "fb85fcc8c1707010ac0c64250d8a56ed0a68fe2d"
+      },
+      {
+        "source_path": "skills/find-animation-opportunities/SKILL.md",
+        "path": "skills/find-animation-opportunities/SKILL.md",
+        "git_blob_sha": "8a72a1931e82d21ae24cd00834f4f0aaebf58a60"
+      },
+      {
+        "source_path": "skills/remove-animations/SKILL.md",
+        "path": "skills/remove-animations/SKILL.md",
+        "git_blob_sha": "ccd6070c53575a9e96995de805eee9ad7d81bc58"
+      },
+      {
+        "source_path": "skills/choreograph/SKILL.md",
+        "path": "skills/choreograph/SKILL.md",
+        "git_blob_sha": "965f7b1ee991adbbc301401cf2f6f6890b247572"
+      },
+      {
+        "source_path": "skills/animation-performance/SKILL.md",
+        "path": "skills/animation-performance/SKILL.md",
+        "git_blob_sha": "c7dd441dde8d597c877e851ed9f9601249351591"
+      },
+      {
+        "source_path": "skills/animation-vocabulary/SKILL.md",
+        "path": "skills/animation-vocabulary/SKILL.md",
+        "git_blob_sha": "e976138ced9ba6e9ecc3d65236c9ec24b753d9c0"
+      },
+      {
+        "source_path": "skills/apple-design/SKILL.md",
+        "path": "skills/apple-design/SKILL.md",
+        "git_blob_sha": "97ec82d4ef630ff7f6f2fd283dc04702a63fcea4"
+      },
+      {
+        "source_path": "skills/gestures/SKILL.md",
+        "path": "skills/gestures/SKILL.md",
+        "git_blob_sha": "94c0e891ff6dc4479eca3c5582b34b6d591d76dd"
+      },
+      {
+        "source_path": "skills/pick-ui-library/SKILL.md",
+        "path": "skills/pick-ui-library/SKILL.md",
+        "git_blob_sha": "0daa705dd8e988bebedbb9f5383667c421273c7e"
+      },
+      {
+        "source_path": "skills/prototype/SKILL.md",
+        "path": "skills/prototype/SKILL.md",
+        "git_blob_sha": "56a648d217a8665f2acdf9d6f6a21bbfb5a325f3"
+      },
+      {
+        "source_path": "skills/mobile-native/SKILL.md",
+        "path": "skills/mobile-native/SKILL.md",
+        "git_blob_sha": "b97d73d9bd5f6b283b03588b852b7a2ad3764673"
+      },
+      {
+        "source_path": "skills/break-ui/SKILL.md",
+        "path": "skills/break-ui/SKILL.md",
+        "git_blob_sha": "52be42ffb02f252e889b8ac3a45b97d9f7a0c36c"
+      },
+      {
+        "source_path": "skills/fix-layout-shift/SKILL.md",
+        "path": "skills/fix-layout-shift/SKILL.md",
+        "git_blob_sha": "9889832e0aa2651d4a701628717f8861dacdab92"
+      },
+      {
+        "source_path": "skills/learn-taste/SKILL.md",
+        "path": "skills/learn-taste/SKILL.md",
+        "git_blob_sha": "9ea9da36bf557e063723df8641ce6b56594170d4"
+      },
+      {
+        "source_path": "skills/ask-emil/SKILL.md",
+        "path": "skills/ask-emil/SKILL.md",
+        "git_blob_sha": "72760b1959da61d9fceb3b2ac9a2e11d14af5604"
+      },
+      {
+        "source_path": "skills/ask-sonner/SKILL.md",
+        "path": "skills/ask-sonner/SKILL.md",
+        "git_blob_sha": "368752157d59c75e7374f84406e26755f35ac8d8"
+      },
+      {
+        "source_path": "skills/animate/RECIPES.md",
+        "path": "skills/animate/RECIPES.md",
+        "git_blob_sha": "20bc376c15b16541b1e45c94b60b23d73ab59656"
+      },
+      {
+        "source_path": "skills/animate-expo/RECIPES.md",
+        "path": "skills/animate-expo/RECIPES.md",
+        "git_blob_sha": "5f702a71a9c531187ae98fc03ae4c47b4048daa2"
+      },
+      {
+        "source_path": "skills/review-animations/STANDARDS.md",
+        "path": "skills/review-animations/STANDARDS.md",
+        "git_blob_sha": "065db58d4331a93c8efe4ea4e9b5f62b599527dc"
+      },
+      {
+        "source_path": "skills/improve-animations/AUDIT.md",
+        "path": "skills/improve-animations/AUDIT.md",
+        "git_blob_sha": "bde2a512b062ca768c01a6b18fc65a42c531bb15"
+      },
+      {
+        "source_path": "skills/improve-animations/PLAN-TEMPLATE.md",
+        "path": "skills/improve-animations/PLAN-TEMPLATE.md",
+        "git_blob_sha": "53fb58d5f17b3a5505a0110942a883db65c87ec3"
+      },
+      {
+        "source_path": "skills/choreograph/RECIPES.md",
+        "path": "skills/choreograph/RECIPES.md",
+        "git_blob_sha": "35461d735091b12a97a52e7669df5c425b825e7f"
+      },
+      {
+        "source_path": "skills/prototype/PICKER.md",
+        "path": "skills/prototype/PICKER.md",
+        "git_blob_sha": "f61186257d9b9f7a4ccd672754be030de6e1aec4"
+      },
+      {
+        "source_path": "skills/break-ui/CATALOG.md",
+        "path": "skills/break-ui/CATALOG.md",
+        "git_blob_sha": "40e348ba2c469cb8e36768223e4b1c0dd135e4fd"
+      },
+      {
+        "source_path": "skills/fix-layout-shift/CATALOG.md",
+        "path": "skills/fix-layout-shift/CATALOG.md",
+        "git_blob_sha": "e47a90ddf0a61e378ca5b9e11117b65ef3963fa5"
+      },
+      {
+        "source_path": "skills/fix-layout-shift/scripts/shifts.cjs",
+        "path": "skills/fix-layout-shift/scripts/shifts.cjs",
+        "git_blob_sha": "fc273c66c1a78a700e399fbdb17f5c1642fc9701"
+      },
+      {
+        "source_path": "LICENSE",
+        "path": "licenses/emil-kowalski-MIT.txt",
+        "git_blob_sha": "57b46f1fd11dc62351ea548104a88aa3f659c11b"
+      }
+    ]
+  },
+  "original_skills": [
+    {
+      "name": "design-engineering",
+      "path": "skills/design-engineering/SKILL.md",
+      "description": "Méthodologie transversale",
+      "version": "1.0",
+      "provenance": "Original AI-assisted library guidance; not independently validated"
+    },
+    {
+      "name": "dashboard-ux",
+      "path": "skills/dashboard-ux/SKILL.md",
+      "description": "Dashboards et données temps réel",
+      "version": "1.0",
+      "provenance": "Original AI-assisted library guidance; not independently validated"
+    },
+    {
+      "name": "data-visualization",
+      "path": "skills/data-visualization/SKILL.md",
+      "description": "Graphiques et représentation quantitative",
+      "version": "1.0",
+      "provenance": "Original AI-assisted library guidance; not independently validated"
+    },
+    {
+      "name": "accessibility-review",
+      "path": "skills/accessibility-review/SKILL.md",
+      "description": "Contrôles d'accessibilité",
+      "version": "1.0",
+      "provenance": "Original AI-assisted library guidance; not independently validated"
+    },
+    {
+      "name": "design-system",
+      "path": "skills/design-system/SKILL.md",
+      "description": "Tokens, composants, cohérence",
+      "version": "1.0",
+      "provenance": "Original AI-assisted library guidance; not independently validated"
+    },
+    {
+      "name": "responsive-ui",
+      "path": "skills/responsive-ui/SKILL.md",
+      "description": "Adaptation multi-écrans",
+      "version": "1.0",
+      "provenance": "Original AI-assisted library guidance; not independently validated"
+    },
+    {
+      "name": "ux-audit",
+      "path": "skills/ux-audit/SKILL.md",
+      "description": "Audit UX et priorisation",
+      "version": "1.0",
+      "provenance": "Original AI-assisted library guidance; not independently validated"
+    }
+  ]
+}
