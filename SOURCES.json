@@ -215,5 +215,63 @@
       "version": "1.0",
       "provenance": "Original AI-assisted library guidance; not independently validated"
     }
+  ],
+  "additional_upstreams": [
+    {
+      "repository": "https://github.com/mankidev/antialgorithm",
+      "ref": "c40b60225b07eae3b720c716f393820caae36bd6",
+      "imported_at": "2026-12-19",
+      "author": "mankidev",
+      "license": "MIT",
+      "license_file": "references/antialgorithm/LICENSE",
+      "adaptation": "skills/antialgorithm/SKILL.md",
+      "files": [
+        {
+          "path": "references/antialgorithm/LICENSE",
+          "source_path": "LICENSE",
+          "git_blob_sha": "c733b8b841f262ede8f722a082b304146098062c"
+        },
+        {
+          "path": "references/antialgorithm/SKILL.md",
+          "source_path": "SKILL.md",
+          "git_blob_sha": "2b9cff89f056dd7c48359ad1b240ab36da09566c"
+        },
+        {
+          "path": "references/antialgorithm/scripts/check.py",
+          "source_path": "scripts/check.py",
+          "git_blob_sha": "bf7a391e8b60a1650450d0a343649b25e3e6f8a0"
+        },
+        {
+          "path": "references/antialgorithm/scripts/history.py",
+          "source_path": "scripts/history.py",
+          "git_blob_sha": "73d82968791911ad26372f6ed90b389535688daa"
+        },
+        {
+          "path": "references/antialgorithm/scripts/moves.py",
+          "source_path": "scripts/moves.py",
+          "git_blob_sha": "4ebd8175480861622393d93a37cbf550ae1fa0d6"
+        },
+        {
+          "path": "references/antialgorithm/scripts/pyproject.toml",
+          "source_path": "scripts/pyproject.toml",
+          "git_blob_sha": "fb919fbec0b4a1bba305c59b804967f3c4431185"
+        },
+        {
+          "path": "references/antialgorithm/scripts/rough.py",
+          "source_path": "scripts/rough.py",
+          "git_blob_sha": "70ad41e8cc76dd8f6728041b9e67a14c5edb7978"
+        },
+        {
+          "path": "references/antialgorithm/scripts/seed.py",
+          "source_path": "scripts/seed.py",
+          "git_blob_sha": "7fedb26cd4f1d9b49b6185e9ec101f727d24040b"
+        },
+        {
+          "path": "references/antialgorithm/visuals.md",
+          "source_path": "visuals.md",
+          "git_blob_sha": "09435d08a0ea77985324081fcdf4a298cd55d14d"
+        }
+      ]
+    }
   ]
 }

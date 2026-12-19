@@ -1,4 +1,4 @@
-# Catalogue UX/UI — V1.0
+# Catalogue UX/UI
 
 ## Référentiels originaux de la bibliothèque
 
@@ -36,6 +36,12 @@
 | [learn-taste](skills/learn-taste/SKILL.md) | Capitaliser les corrections dans DESIGN.md |
 | [ask-emil](skills/ask-emil/SKILL.md) | Sélectionner un skill adapté |
 | [ask-sonner](skills/ask-sonner/SKILL.md) | Guide des notifications Sonner |
+
+## Exploration créative (à la demande)
+
+| Skill | Usage |
+|---|---|
+| [antialgorithm](skills/antialgorithm/SKILL.md) | Idées, noms et directions visuelles moins génériques, sur demande explicite ; adaptation MIT de mankidev |
 
 ## Combinaisons recommandées
 
