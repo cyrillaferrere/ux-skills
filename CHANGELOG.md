@@ -1,5 +1,10 @@
 # Historique
 
+## Non publié — 2026-12-19
+
+- Ajout d’`antialgorithm` en mode explicite, sans dépendance requise pour l’adaptation.
+- Conservation du skill amont, de sa note visuelle, de ses scripts facultatifs et de sa licence avec leur provenance. Aucun script exécuté.
+
 ## 1.0 — 2026-12-02
 
 - Initialisation de la bibliothèque publique de référence.

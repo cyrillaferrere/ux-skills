@@ -21,6 +21,8 @@ les corrections prioritaires avec leurs critères de validation.
 
 Le dépôt n'est pas une application, n'installe aucune dépendance et ne déploie rien. Les scripts d'audit tiers sont des ressources à examiner avant toute exécution. Ne jamais copier d'informations privées, secrets ou données métier dans ce dépôt public.
 
+Pour une exploration créative, [antialgorithm](skills/antialgorithm/SKILL.md) s’utilise sur demande explicite. Le dossier contient aussi une consigne courte à copier dans ChatGPT, sans installation.
+
 ## Structure
 
 - `skills/` — dossiers autonomes SKILL.md, recettes, standards et fichiers associés.
